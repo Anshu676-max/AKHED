@@ -1,0 +1,371 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Bebas+Neue&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080808;
+    color: white;
+    font-family: 'Manrope', sans-serif;
+}
+
+/* NAVBAR */
+
+.navbar {
+    height: 85px;
+    padding: 0 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #292929;
+}
+
+.logo {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 38px;
+    color: #c79b52;
+    text-decoration: none;
+    letter-spacing: 3px;
+}
+
+.navbar span {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #999;
+}
+
+/* MAIN CONTAINER */
+
+.admin-container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 80px auto;
+}
+
+/* LOGIN */
+
+.login-section {
+    max-width: 480px;
+    margin: 80px auto;
+    padding: 45px;
+    background: #141414;
+    border: 1px solid #292929;
+}
+
+.category {
+    color: #c79b52;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.login-section h1,
+.dashboard h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 55px;
+    letter-spacing: 2px;
+    margin-bottom: 35px;
+}
+
+/* FORMS */
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    color: #aaa;
+    font-size: 12px;
+    margin: 18px 0 9px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 16px;
+    background: #080808;
+    border: 1px solid #383838;
+    color: white;
+    outline: none;
+    font-family: 'Manrope', sans-serif;
+    font-size: 14px;
+}
+
+input:focus,
+select:focus {
+    border-color: #c79b52;
+}
+
+select {
+    cursor: pointer;
+    appearance: none;
+}
+
+select option {
+    background: #141414;
+    color: white;
+}
+
+/* BUTTONS */
+
+form button {
+    margin-top: 28px;
+    padding: 17px;
+    background: #c79b52;
+    color: black;
+    border: none;
+    font-weight: 800;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background: white;
+}
+
+/* DASHBOARD */
+
+.dashboard h1 {
+    margin-bottom: 40px;
+}
+
+.admin-card {
+    background: #141414;
+    border: 1px solid #292929;
+    padding: 35px;
+    margin-bottom: 30px;
+}
+
+.admin-card h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 30px;
+    letter-spacing: 2px;
+    color: #c79b52;
+    margin-bottom: 20px;
+}
+
+/* PRODUCT LIST */
+
+#productList {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.admin-product {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px;
+    background: #080808;
+    border: 1px solid #292929;
+    gap: 15px;
+}
+
+.admin-product button {
+    padding: 10px 18px;
+    background: #292020;
+    color: #ff7777;
+    border: 1px solid #633333;
+    cursor: pointer;
+}
+
+.admin-product button:hover {
+    background: #633333;
+    color: white;
+}
+
+/* ORDER DASHBOARD */
+
+.order-dashboard-info {
+    background: #080808;
+    border: 1px solid #292929;
+    padding: 20px;
+    margin: 25px 0;
+}
+
+.order-dashboard-info h3 {
+    font-size: 15px;
+    color: #aaa;
+}
+
+.order-dashboard-info span {
+    color: #c79b52;
+    font-size: 22px;
+    margin-left: 8px;
+}
+
+#orderList {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#orderList > p {
+    color: #888;
+    font-size: 14px;
+    padding: 20px 0;
+}
+
+/* ORDER CARD */
+
+.admin-order {
+    background: #080808;
+    border: 1px solid #333;
+    padding: 22px;
+    transition: 0.3s;
+}
+
+.admin-order:hover {
+    border-color: #c79b52;
+}
+
+.admin-order h3 {
+    color: #c79b52;
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+.admin-order p {
+    color: #aaa;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.admin-order strong {
+    color: white;
+}
+
+.order-status {
+    display: inline-block;
+    padding: 7px 12px;
+    margin-top: 12px;
+    background: #302719;
+    color: #e0b96d;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.order-actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.order-actions button {
+    padding: 11px 17px;
+    border: none;
+    cursor: pointer;
+    font-weight: 800;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.confirm-order {
+    background: #c79b52;
+    color: black;
+}
+
+.confirm-order:hover {
+    background: white;
+}
+
+.cancel-order {
+    background: #392020;
+    color: #ff7777;
+    border: 1px solid #633333 !important;
+}
+
+.cancel-order:hover {
+    background: #633333;
+    color: white;
+}
+
+.status-select {
+    max-width: 220px;
+    margin-top: 15px;
+}
+
+/* LOGOUT */
+
+.logout-btn {
+    padding: 15px 30px;
+    background: transparent;
+    border: 1px solid #c79b52;
+    color: #c79b52;
+    cursor: pointer;
+    letter-spacing: 2px;
+}
+
+.logout-btn:hover {
+    background: #c79b52;
+    color: black;
+}
+
+/* PRODUCT IMAGE UPLOAD */
+
+input[type="file"] {
+    padding: 14px;
+    border: 1px dashed #c79b52;
+    cursor: pointer;
+}
+
+#imagePreview {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    margin-top: 18px;
+    border: 1px solid #c79b52;
+    border-radius: 4px;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        padding: 0 5%;
+    }
+
+    .admin-container {
+        margin: 45px auto;
+    }
+
+    .login-section {
+        padding: 25px;
+        margin: 40px auto;
+    }
+
+    .login-section h1,
+    .dashboard h1 {
+        font-size: 45px;
+    }
+
+    .admin-card {
+        padding: 22px;
+    }
+
+    .admin-product {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .admin-order {
+        padding: 17px;
+    }
+
+    .order-actions {
+        flex-direction: column;
+    }
+
+    .order-actions button {
+        width: 100%;
+    }
+}

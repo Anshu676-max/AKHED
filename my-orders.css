@@ -1,0 +1,345 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Bebas+Neue&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080808;
+    color: white;
+    font-family: 'Manrope', sans-serif;
+}
+
+/* NAVBAR */
+
+.navbar {
+    height: 85px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #242424;
+}
+
+.logo {
+    color: #c79b52;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 38px;
+    letter-spacing: 3px;
+    text-decoration: none;
+}
+
+.back-btn {
+    color: #c79b52;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+/* MAIN CONTAINER */
+
+.orders-container {
+    width: 90%;
+    max-width: 1050px;
+    margin: 65px auto;
+}
+
+/* HEADING */
+
+.page-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.page-heading p {
+    color: #c79b52;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 4px;
+    margin-bottom: 12px;
+}
+
+.page-heading h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 65px;
+    letter-spacing: 3px;
+}
+
+.page-heading span {
+    color: #999;
+    font-size: 13px;
+}
+
+/* LOOKUP CARD */
+
+.lookup-card {
+    max-width: 600px;
+    margin: 0 auto 45px;
+    padding: 30px;
+    background: #111;
+    border: 1px solid #292929;
+    border-radius: 12px;
+}
+
+.lookup-card h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 28px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.lookup-card p {
+    color: #999;
+    font-size: 12px;
+    margin-bottom: 22px;
+}
+
+#lookupForm {
+    display: flex;
+    gap: 12px;
+}
+
+#lookupPhone {
+    flex: 1;
+    min-width: 0;
+    padding: 15px;
+    background: #080808;
+    border: 1px solid #333;
+    border-radius: 6px;
+    color: white;
+    outline: none;
+}
+
+#lookupPhone:focus {
+    border-color: #c79b52;
+}
+
+#lookupForm button {
+    padding: 0 22px;
+    background: #c79b52;
+    border: none;
+    border-radius: 6px;
+    color: #080808;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+
+/* ORDER SECTION */
+
+.orders-section {
+    width: 100%;
+}
+
+.empty-message {
+    text-align: center;
+    color: #888;
+    padding: 35px;
+    background: #111;
+    border: 1px solid #292929;
+    border-radius: 10px;
+}
+
+/* ORDER CARD */
+
+.customer-order {
+    background: #111;
+    border: 1px solid #292929;
+    border-radius: 12px;
+    padding: 28px;
+    margin-bottom: 22px;
+}
+
+.customer-order h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 27px;
+    letter-spacing: 2px;
+    color: #c79b52;
+    margin-bottom: 15px;
+}
+
+.customer-order p {
+    color: #aaa;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.customer-order strong {
+    color: white;
+}
+
+/* STATUS */
+
+.customer-status {
+    display: inline-block;
+    padding: 9px 15px;
+    margin: 12px 0;
+    background: rgba(199, 155, 82, 0.12);
+    border: 1px solid #c79b52;
+    border-radius: 30px;
+    color: #e0b96d;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+/* DELIVERY */
+
+.delivery-info {
+    margin: 15px 0;
+    padding: 16px;
+    background: #181818;
+    border-radius: 8px;
+}
+
+.delivery-info span {
+    color: #999;
+    font-size: 12px;
+}
+
+.delivery-info strong {
+    display: block;
+    color: #c79b52;
+    margin-top: 7px;
+    font-size: 15px;
+}
+
+/* CANCEL BUTTON */
+
+.cancel-customer-order {
+    margin-top: 15px;
+    padding: 13px 20px;
+    background: transparent;
+    border: 1px solid #b94c4c;
+    border-radius: 5px;
+    color: #ff7777;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cancel-customer-order:hover {
+    background: #b94c4c;
+    color: white;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        padding: 0 5%;
+    }
+
+    .orders-container {
+        margin: 40px auto;
+    }
+
+    .page-heading h1 {
+        font-size: 52px;
+    }
+
+    .lookup-card {
+        padding: 22px;
+    }
+
+    #lookupForm {
+        flex-direction: column;
+    }
+
+    #lookupForm button {
+        padding: 15px;
+    }
+
+    .customer-order {
+        padding: 20px;
+    }
+
+}
+/* ORDER TRACKING TIMELINE */
+
+.order-tracking {
+    margin: 25px 0;
+    padding: 22px;
+    background: #181818;
+    border: 1px solid #303030;
+    border-radius: 10px;
+}
+
+.order-tracking h3 {
+    color: #c79b52;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 23px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.tracking-step {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 18px;
+    position: relative;
+}
+
+.tracking-step:last-child {
+    margin-bottom: 0;
+}
+
+.tracking-circle {
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #555;
+    border-radius: 50%;
+    color: #888;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.tracking-step span {
+    color: #777;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.tracking-step.completed .tracking-circle {
+    background: #c79b52;
+    border-color: #c79b52;
+    color: #080808;
+}
+
+.tracking-step.completed span {
+    color: #e0b96d;
+}
+
+.tracking-cancelled {
+    color: #ff7777 !important;
+    font-weight: 800;
+    letter-spacing: 1px;
+    font-size: 12px;
+}
+
+/* MOBILE TRACKING */
+
+@media (max-width: 600px) {
+
+    .order-tracking {
+        padding: 18px;
+    }
+
+    .tracking-step {
+        gap: 12px;
+    }
+
+}

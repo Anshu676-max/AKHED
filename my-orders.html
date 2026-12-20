@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Orders | AKHED</title>
+
+    <link rel="stylesheet" href="my-orders.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">AKHED.</a>
+
+        <a href="index.html" class="back-btn">BACK TO SHOP</a>
+    </nav>
+
+
+    <!-- MY ORDERS -->
+
+    <main class="orders-container">
+
+        <div class="page-heading">
+            <p>AKHED STREETWEAR</p>
+            <h1>MY ORDERS</h1>
+            <span>Track your orders and manage your purchases.</span>
+        </div>
+
+
+        <!-- PHONE VERIFICATION -->
+
+        <section class="lookup-card">
+
+            <h2>FIND YOUR ORDERS</h2>
+
+            <p>Enter the phone number used while placing your order.</p>
+
+            <form id="lookupForm">
+
+                <input
+                    type="tel"
+                    id="lookupPhone"
+                    placeholder="Enter 10-digit phone number"
+                    pattern="[0-9]{10}"
+                    maxlength="10"
+                    required
+                >
+
+                <button type="submit">
+                    FIND ORDERS
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- ORDER LIST -->
+
+        <section class="orders-section">
+
+            <div id="ordersContainer">
+
+                <p class="empty-message">
+                    Enter your phone number to view your orders.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="my-orders.js"></script>
+
+</body>
+
+</html>

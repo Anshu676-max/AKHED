@@ -1,0 +1,263 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Bebas+Neue&display=swap');
+
+:root {
+    --black: #080808;
+    --card: #141414;
+    --gold: #c79b52;
+    --white: #ffffff;
+    --grey: #999999;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--black);
+    color: var(--white);
+    font-family: 'Manrope', sans-serif;
+}
+
+/* NAVBAR */
+
+header {
+    width: 100%;
+    position: absolute;
+    top: 0;
+    z-index: 10;
+}
+
+.navbar {
+    height: 85px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #252525;
+}
+
+.logo {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 38px;
+    color: var(--gold);
+    text-decoration: none;
+    letter-spacing: 3px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 40px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+/* HERO */
+
+.hero {
+    min-height: 720px;
+    padding: 180px 8% 100px;
+    display: flex;
+    align-items: center;
+    background:
+        radial-gradient(ellipse at 75% 50%, #292014 0%, transparent 45%),
+        linear-gradient(110deg, #080808 55%, #15110c);
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.hero-content > p:first-child {
+    color: var(--gold);
+    letter-spacing: 5px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(75px, 10vw, 125px);
+    line-height: 0.9;
+    letter-spacing: 2px;
+}
+
+.hero-description {
+    color: var(--grey);
+    margin: 30px 0;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.shop-button {
+    display: inline-block;
+    padding: 17px 28px;
+    background: var(--gold);
+    color: black;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.shop-button:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+/* SHOP SECTION */
+
+.shop-section {
+    padding: 100px 8%;
+}
+
+.section-heading {
+    margin-bottom: 50px;
+}
+
+.section-heading p {
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 12px;
+}
+
+.section-heading h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 55px;
+    letter-spacing: 2px;
+}
+
+/* PRODUCTS */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.product-card {
+    text-decoration: none;
+    color: white;
+    display: block;
+}
+
+.product-image {
+    height: 420px;
+    background: linear-gradient(145deg, #202020, #111111);
+    border: 1px solid #292929;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 25px;
+    transition: 0.4s;
+}
+
+.product-image span {
+    color: var(--gold);
+    font-size: 13px;
+}
+
+.product-image p {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 45px;
+    letter-spacing: 3px;
+    color: #777;
+}
+
+.product-card:hover .product-image {
+    border-color: var(--gold);
+    transform: translateY(-5px);
+}
+
+.product-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 0;
+}
+
+.product-info h3 {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.product-info p {
+    color: var(--gold);
+    font-weight: 700;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 55px 8%;
+    border-top: 1px solid #292929;
+    text-align: center;
+}
+
+footer h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 45px;
+    color: var(--gold);
+    letter-spacing: 4px;
+}
+
+footer p {
+    color: var(--grey);
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-top: 15px;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    .navbar {
+        padding: 0 5%;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .hero {
+        min-height: 650px;
+        padding: 150px 6% 80px;
+    }
+
+    .hero h1 {
+        font-size: 75px;
+    }
+
+    .shop-section {
+        padding: 75px 6%;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .product-image {
+        height: 380px;
+    }
+}

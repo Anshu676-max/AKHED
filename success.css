@@ -1,0 +1,184 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Bebas+Neue&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080808;
+    color: white;
+    font-family: 'Manrope', sans-serif;
+}
+
+/* NAVBAR */
+
+.navbar {
+    height: 85px;
+    display: flex;
+    align-items: center;
+    padding: 0 8%;
+    border-bottom: 1px solid #242424;
+}
+
+.logo {
+    color: #c79b52;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 38px;
+    text-decoration: none;
+    letter-spacing: 3px;
+}
+
+/* SUCCESS CONTAINER */
+
+.success-container {
+    min-height: calc(100vh - 85px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 20px;
+}
+
+.success-card {
+    width: 100%;
+    max-width: 580px;
+    padding: 50px 45px;
+    background: #111;
+    border: 1px solid #292929;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 20px 80px rgba(0, 0, 0, 0.5);
+}
+
+/* SUCCESS ICON */
+
+.success-icon {
+    width: 75px;
+    height: 75px;
+    margin: 0 auto 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: rgba(91, 180, 110, 0.12);
+    border: 1px solid #4b9d60;
+    color: #65c77d;
+    font-size: 38px;
+    font-weight: 700;
+}
+
+/* TEXT */
+
+.success-label {
+    color: #c79b52;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 4px;
+    margin-bottom: 12px;
+}
+
+.success-card h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 65px;
+    letter-spacing: 3px;
+    line-height: 1;
+}
+
+.success-card h2 {
+    color: #c79b52;
+    font-size: 15px;
+    letter-spacing: 2px;
+    margin-top: 12px;
+}
+
+.success-message {
+    color: #999;
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 20px 0 30px;
+}
+
+/* ORDER DETAILS */
+
+.order-details {
+    background: #181818;
+    border: 1px solid #292929;
+    border-radius: 12px;
+    padding: 22px;
+    text-align: left;
+    margin-bottom: 30px;
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 14px 0;
+    border-bottom: 1px solid #303030;
+}
+
+.detail-row:last-child {
+    border-bottom: none;
+}
+
+.detail-row span {
+    color: #999;
+    font-size: 12px;
+}
+
+.detail-row strong {
+    color: white;
+    font-size: 12px;
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+#orderTotal {
+    color: #c79b52;
+    font-size: 16px;
+}
+
+/* BUTTON */
+
+.shop-btn {
+    display: inline-block;
+    width: 100%;
+    padding: 17px;
+    background: #c79b52;
+    color: #080808;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.shop-btn:hover {
+    background: #e0b96d;
+    transform: translateY(-3px);
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .success-card {
+        padding: 35px 20px;
+    }
+
+    .success-card h1 {
+        font-size: 52px;
+    }
+
+    .success-card h2 {
+        font-size: 12px;
+    }
+
+    .detail-row {
+        gap: 10px;
+    }
+
+}
